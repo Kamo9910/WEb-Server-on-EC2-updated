@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Web server on Amazon EC2</title>
+</head>
+<body>
+        <div class="centered-text">
+
+        <h1>Web server on Amazon EC2</h1>
+        
+        <img class="myImage" src="images.jpg" alt="Amazon EC2" style="transition: transform 0.3s ease;" height="50%" width="50%">
+        
+        <h2>Project Overview:</h2>
+        <p>Amazon Elastic Compute Cloud (EC2) is a core AWS serice that provides resizible Compute capacity in the cloud  </p>
+        
+        <h3>Steps taken to complets this project :</h3>
+            <h4>1. Sign into AWS and Access EC2</h4>
+            <img class="myImage" src="Screenshot (1).png" alt="Amazon EC2" style="transition: transform 0.3s ease;" height="50%" width="50%">
+            <br>
+            <img class="myImage" src="Screenshot (2).png" alt="Amazon EC2" style="transition: transform 0.3s ease;" height="50%" width="50%">
+            <br>
+            <img class="myImage" src="Screenshot (11).png" alt="Amazon EC2" style="transition: transform 0.3s ease;" height="50%" width="50%">
+            <br>
+            <img class="myImage" src="Screenshot (12).png" alt="Amazon EC2" style="transition: transform 0.3s ease;" height="50%" width="50%">
+            <br>
+            <img class="myImage" src="Screenshot (3).png" alt="Amazon EC2" style="transition: transform 0.3s ease;" height="50%" width="50%">
+             <br>  
+            <p>- Navigate to EC2 Dashboard : Launch instance<br>
+                - Set the Name <br>
+                - Choose an Amazon Machine Image (AMI) : Amazon Linux 2023 <br>
+                - Select instance type : t2.micro(free tier eligible)</p>
+            <br>
+            <h4>2. Configure Security Groups</h4>
+            
+                <img class="myImage" src="Screenshot (5).png" alt="Amazon EC2" style="transition: transform 0.3s ease;" height="50%" width="50%">
+                <br>
+                <p>- Create a new security group or use an existing one <br>
+                - Add rules to allow: <br> *SSH (port 22)- For remote access. <br> *HTTP(port 80)- For web traffic.</p>
+                <br>
+                 <h4>3. Create and Download a key Pair </h4>
+                    <br>
+                 <img class="myImage" src="Screenshot (4).png" alt="Amazon EC2" style="transition: transform 0.3s ease;" height="50%" width="50%">
+                    <br>
+                    <p>- This is used to securely connect to your instance via SSH<br>
+                    - Save the .pem file  </p>
+            <br>
+            <h4>4. Install a Web Server </h4>
+            <br>
+            <img class="myImage" src="Screenshot (6).png" alt="Amazon EC2 " style="transition: transform 0.3s ease;" height="50%" width="50%">
+            <br>
+            <h4>5. Launch the instance</h4>
+            <br>
+            <img class="myImage" src="Screenshot (10).png" alt="Amazon EC2 " style="transition: transform 0.3s ease;" height="50%" width="50%">
+            <br>
+            <img class="myImage" src="Screenshot (7).png" alt="Amazon EC2 " style="transition: transform 0.3s ease;" height="50%" width="50%">
+                <p>- Review and click Launch<br>
+                - Wait for the instance to initialize</p>
+            <br>
+            <h4>6. Deploy Your Website</h4>
+            <img class="myImage" src="Screenshot (8).png" alt="Amazon EC2 " style="transition: transform 0.3s ease;" height="50%" width="50%">
+            <br>
+            <img class="myImage" src="Screenshot (9).png" alt="Amazon EC2 " style="transition: transform 0.3s ease;" height="50%" width="50%">
+            <br>
+            <p>- Visit your EC2 public IP in a browser</p>
+        <h3>Key Features</h3>
+            <p>- Launch virtual machines (called instances ) with customizable OS, CPU, Memory and Storage <br>
+            - Host web applications, run backend services or perform batch processing <br>
+            - Scale resources up or down based on demand</p>
+        </div>
+
+        <script src="javascript.js" charset="utf-8" ></script>
+
+</body>
+</html>
